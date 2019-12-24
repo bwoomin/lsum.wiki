@@ -7,7 +7,7 @@
 
 ## Non pretrained based
 #### A Discourse-Aware Attention Model for Abstractive Summarization of Long Documents, NAACL 2018
-![model_img](./img/1.png)
+![model_img](https://github.com/bwoomin/lsum/raw/master/img/1.png)
 
 #### [PAPER](https://www.aclweb.org/anthology/N18-2097.pdf)
 * Type : Abstractive
@@ -31,7 +31,7 @@
         3) Not general framework (only highly structured documents can benefit from this architecture) : "My opinion"
 
 #### Improving Neural Abstractive Document Summarization with Structural Regularization, EMNLP 2018
-![model_img](./img/2.PNG)
+![model_img](https://github.com/bwoomin/lsum/raw/master/img/2.PNG)
 
 #### [PAPER](https://www.aclweb.org/anthology/D18-1441.pdf)
 * Type : Abstractive
@@ -54,14 +54,14 @@
         
         4) 
      
-     ![strCom](./img/3.PNG)
+     ![strCom](https://github.com/bwoomin/lsum/raw/master/img/3.PNG)
      
      Alpha is attention for sentences -> if alpha's distribution is sparse, entropy(right part of formula) will be low -> strCom will be high which means the sentence we are generating is compressed version of several source sentences
-     ![strCov](./img/4.PNG)
+     ![strCov](https://github.com/bwoomin/lsum/raw/master/img/4.PNG)
      
      In the min term right side can be seen as a coverage by sentences generated before this time t. If the sentence now we are generating covers the source sentence more than the amount that we have already covered, the min term will become bigger and coverage will be low.
      
-     ![loss](./img/5.PNG)
+     ![loss](https://github.com/bwoomin/lsum/raw/master/img/5.PNG)
      
 * Problem/ Future
         
@@ -88,7 +88,7 @@
     
         2) Input (sequence, binary relationships) -> per-element representations and sequence representation -> Forward to GNN to get e' s
             To obtain graph-level representation, use weighted averaging with e' we got from GNN
-     ![graph_representation](./img/6.PNG)
+     ![graph_representation](https://github.com/bwoomin/lsum/raw/master/img/6.PNG)
 * Problem/ Future
     
         1) On CNN/DM it shows lower result compare to Pointer network(See st al. 2017) : "My opinion" 
@@ -98,7 +98,7 @@
         3) GNN can capture longer relationships -> potential : "My opinion"
 
 #### Hierarchical Transformers for Multi-Document Summarization, ACL 2019
-![model_img](./img/7.PNG)
+![model_img](https://github.com/bwoomin/lsum/raw/master/img/7.PNG)
 
 ** For this paper we are going to focus on the encoding part not paragraph ranking or something other than thing we need.
 
@@ -130,7 +130,7 @@
         3) Model size can be problem(considering number of heads are not like one or two) : "My opinion"
 ## Pretrained based
 #### A Discourse-Aware Attention Model for Abstractive Summarization of Long Documents, EMNLP 2019
-![model_img](./img/8.PNG)
+![model_img](https://github.com/bwoomin/lsum/raw/master/img/8.PNG)
 
 #### [PAPER](https://arxiv.org/pdf/1908.08345.pdf)
 * Type : Abstractive,Extractive
@@ -159,7 +159,7 @@
         2) No special adding on BERT which means this model also contains inherent problems of BERT(eg. limit on number of tokens, big model size) : "My opinion"
         
 #### BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension
-![model_img](./img/9.PNG)
+![model_img](https://github.com/bwoomin/lsum/raw/master/img/9.PNG)
 
 #### [PAPER](https://arxiv.org/pdf/1908.08345.pdf)
 * Type : Abstractive
